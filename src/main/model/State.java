@@ -72,10 +72,6 @@ public class State {
         return spentBucks;
     }
 
-    public long getTotalPoints() {
-        return totalPoints;
-    }
-
     public int getRoundNo() {
         return roundNo;
     }
