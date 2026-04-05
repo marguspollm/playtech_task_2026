@@ -3,33 +3,38 @@ package model;
 import java.util.List;
 import java.util.Map;
 
+import static model.AgeBracket.*;
+import static model.Category.*;
+import static model.Gender.*;
+import static model.SubscriptionStatus.*;
+
 public class ValuesConfig {
     private final int BASE_BID = 30;
     private double bidCorrection = 1;
 
     private static final Map<AgeBracket, Double> AGE_VALUES = Map.of(
-            AgeBracket.AGE_13_17, 0.2,
-            AgeBracket.AGE_18_24, 0.25,
-            AgeBracket.AGE_25_34, 0.25,
-            AgeBracket.AGE_35_44, 0.15,
-            AgeBracket.AGE_45_54, 0.1,
-            AgeBracket.AGE_55, 0.05);
+            AGE_13_17, 0.2,
+            AGE_18_24, 0.25,
+            AGE_25_34, 0.25,
+            AGE_35_44, 0.15,
+            AGE_45_54, 0.1,
+            AGE_55, 0.05);
     private static final Map<Gender, Double> GENDER_VALUES = Map.of(
-            Gender.F, 0.55,
-            Gender.M, 0.45);
+            F, 0.55,
+            M, 0.45);
     private static final Map<SubscriptionStatus, Double> SUBSCRIPTION_VALUES = Map.of(
-            SubscriptionStatus.Y, 0.2,
-            SubscriptionStatus.N, 0.05);
+            Y, 0.2,
+            N, 0.05);
 
     private final Map<Category, Map<Category, List<Double>>> CATEGORY_VALUES = Map.of(
-            Category.MUSIC,
+            MUSIC,
             Map.of(
-                    Category.MUSIC, List.of(0.25, 0.15, 0.1),
-                    Category.BEAUTY, List.of(0.01, 0.01, 0.01),
-                    Category.VIDEO_GAMES, List.of(0.03, 0.02, 0.01),
-                    Category.ASMR, List.of(0.03, 0.02, 0.01),
-                    Category.KIDS, List.of(0.02, 0.01, 0.01),
-                    Category.SPORTS, List.of(0.02, 0.02, 0.01)));
+                    MUSIC, List.of(0.25, 0.15, 0.1),
+                    BEAUTY, List.of(0.01, 0.01, 0.01),
+                    VIDEO_GAMES, List.of(0.03, 0.02, 0.01),
+                    ASMR, List.of(0.03, 0.02, 0.01),
+                    KIDS, List.of(0.02, 0.01, 0.01),
+                    SPORTS, List.of(0.02, 0.02, 0.01)));
 
     public ValuesConfig() {
     }
