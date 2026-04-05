@@ -1,9 +1,9 @@
 package model;
 
 public class Weights {
-    private final double categoryWeight = 0.20;
-    private final double engagementWeight = 0.30;
-    private final double viewWeight = 0.35; 
+    private final double categoryWeight = 0.40;
+    private final double engagementWeight = 0.25;
+    private final double viewWeight = 0.20;
     private final double subscriberWeight = 0.05;
     private final double genderWeight = 0.05;
     private final double ageWeight = 0.05;

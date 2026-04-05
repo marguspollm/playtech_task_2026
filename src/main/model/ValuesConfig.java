@@ -20,11 +20,11 @@ public class ValuesConfig {
             AGE_45_54, 0.1,
             AGE_55, 0.05);
     private static final Map<Gender, Double> GENDER_VALUES = Map.of(
-            F, 0.55,
-            M, 0.45);
+            F, 0.6,
+            M, 0.4);
     private static final Map<SubscriptionStatus, Double> SUBSCRIPTION_VALUES = Map.of(
-            Y, 0.2,
-            N, 0.05);
+            Y, 0.4,
+            N, 0.1);
 
     private final Map<Category, Map<Category, List<Double>>> CATEGORY_VALUES = Map.of(
             MUSIC,
