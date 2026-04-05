@@ -11,7 +11,6 @@ import java.io.InputStreamReader;
 
 public class Main {
 
-    // Set advertising category
     private static final Category category = Category.MUSIC;
     private static final State state = new State();
 
