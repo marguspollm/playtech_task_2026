@@ -1,3 +1,5 @@
+import java.io.BufferedReader;
+import java.io.InputStreamReader;
 import model.Category;
 import model.State;
 import model.Video;
@@ -5,9 +7,6 @@ import model.Viewer;
 import util.BidLogic;
 import util.Parser;
 import util.ResponseHandler;
-
-import java.io.BufferedReader;
-import java.io.InputStreamReader;
 
 public class Main {
 
@@ -59,7 +58,7 @@ public class Main {
 
                 // Reply start and max bids
                 System.out.println(
-                        state.getRoundStats().getCurrentBid() + " " + state.getRoundStats().getCurrentMaxBid());
+                    state.getRoundStats().getCurrentBid() + " " + state.getRoundStats().getCurrentMaxBid());
                 state.plusRoundNo();
 
             } catch (Exception ignored) {
